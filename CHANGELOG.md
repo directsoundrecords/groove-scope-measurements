@@ -4,7 +4,7 @@ All notable repository and measurement-record changes are documented here.
 
 ## 1.1.23 — 2026-12-12
 
-- Added the unweighted wow and flutter readings for each track to the GS-2026-0021 library card and measurement summary. The card marks DIN-shaped RMS as unrecorded and stays outside the numerical DIN comparison.
+- Published a 0.017% DIN-shaped wow and flutter RMS estimate for GS-2026-0021 alongside the unweighted track readings. Record 1.0.2 documents the calculation from rotation fingerprints. The library excludes the estimate from DIN rankings.
 
 ## 1.1.22 — 2026-12-12
 
