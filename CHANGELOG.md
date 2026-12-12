@@ -2,6 +2,10 @@
 
 All notable repository and measurement-record changes are documented here.
 
+## 1.1.22 — 2026-12-12
+
+- Corrected the cartridge name for GS-2026-0021 to Ortofon 2M Black in record 1.0.1 and the public library. Added a corrected PDF alongside the original. All measurement values are unchanged.
+
 ## 1.1.21 — 2026-11-17
 
 - Withdrew GS-2026-0020, “audio technica”, at the publisher’s request. Removed its public page, website images and library listing; retained the source archive and original numerical results.

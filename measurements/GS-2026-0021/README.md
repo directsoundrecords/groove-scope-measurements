@@ -1,4 +1,4 @@
-# Ortofon - M2 Black — 1 kHz Reference Check
+# Ortofon 2M Black — 1 kHz Reference Check
 
 Measurement ID: GS-2026-0021
 
@@ -10,7 +10,7 @@ Misura effettuata dopo aver diminuito velocità di rotazione dopo prima misurazi
 
 - turntable: Technics - SL-1210 GR
 - tonearm: Technics
-- cartridge: Ortofon - M2 Black
+- cartridge: Ortofon 2M Black
 - stylus: not\_recorded
 - phono stage: not\_recorded
 - test record: Ortofon Test Record
@@ -81,6 +81,13 @@ Harmonics are relative to the expected main-channel 1 kHz fundamental.
 
 ## Source and reuse
 
+[Corrected PDF](report-corrected.pdf) · [Original PDF](report.pdf)
+
 [Saved capture](capture.json), [structured record](measurement.json), [checksums](checksums.sha256). Capture and exporter versions are separate. No raw audio is published.
 
 Licence: CC BY 4.0. [Public measurement](https://measurements.directsoundrecords.com/groove-scope/measurements/GS-2026-0021.html).
+
+## Changelog
+
+- 1.0.1 — Corrected the cartridge name to Ortofon 2M Black. The original report and saved capture are unchanged.
+- 1.0.0 — Published the approved submission.
