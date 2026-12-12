@@ -2,6 +2,10 @@
 
 All notable repository and measurement-record changes are documented here.
 
+## 1.1.23 — 2026-12-12
+
+- Added the unweighted wow and flutter readings for each track to the GS-2026-0021 library card and measurement summary. The card marks DIN-shaped RMS as unrecorded and stays outside the numerical DIN comparison.
+
 ## 1.1.22 — 2026-12-12
 
 - Corrected the cartridge name for GS-2026-0021 to Ortofon 2M Black in record 1.0.1 and the public library. Added a corrected PDF alongside the original. All measurement values are unchanged.
