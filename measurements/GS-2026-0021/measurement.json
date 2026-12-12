@@ -2,9 +2,9 @@
     "$schema": "../../data/schema/measurement.schema.json",
     "schema_version": "1.0.0",
     "measurement_id": "GS-2026-0021",
-    "record_version": "1.0.0",
+    "record_version": "1.0.1",
     "publication_status": "published",
-    "title": "Ortofon - M2 Black — 1 kHz Reference Check",
+    "title": "Ortofon 2M Black — 1 kHz Reference Check",
     "language": "en",
     "creator": {
         "name": "Anonymous contributor",
@@ -31,7 +31,7 @@
     "setup": {
         "turntable": "Technics - SL-1210 GR",
         "tonearm": "Technics",
-        "cartridge": "Ortofon - M2 Black",
+        "cartridge": "Ortofon 2M Black",
         "stylus": "not_recorded",
         "phono_stage": "not_recorded",
         "test_record": "Ortofon Test Record",
@@ -207,6 +207,7 @@
             "assets/source/level-modulation-left.png",
             "assets/source/level-modulation-right.png"
         ],
-        "source_report": "report.pdf"
+        "source_report": "report.pdf",
+        "corrected_report": "report-corrected.pdf"
     }
 }
