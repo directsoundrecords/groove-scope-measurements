@@ -1,7 +1,23 @@
 {
     "schema_version": "1.0.0",
-    "updated": "2026-11-17",
+    "updated": "2026-12-12",
     "measurements": [
+        {
+            "measurement_id": "GS-2026-0021",
+            "title": "Ortofon - M2 Black — 1 kHz Reference Check",
+            "short_title": "Ortofon - M2 Black",
+            "date": "2026-11-16",
+            "status": "published",
+            "hero_image": "assets/GS-2026-0021/source/setup-photo.jpg",
+            "summary": "Misura effettuata dopo aver diminuito velocità di rotazione dopo prima misurazione",
+            "primary_metrics": {
+                "playback_rpm": 33.32924630070127,
+                "speed_error_percent": -0.012261097896193451,
+                "average_separation_db": 33.8937557819861
+            },
+            "measurement_url": "measurements/GS-2026-0021.html",
+            "provenance_label": "App submission reviewed by Direct Sound Records"
+        },
         {
             "measurement_id": "GS-2026-0016",
             "title": "AVID Reference Ruby — 1 kHz Reference Check",
