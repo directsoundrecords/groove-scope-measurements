@@ -15,6 +15,13 @@
                 "speed_error_percent": -0.012261097896193451,
                 "average_separation_db": 33.8937557819861
             },
+            "estimates": {
+                "din_shaped_wow_flutter_rms_percent": {
+                    "value": 0.017,
+                    "source": "rotation_fingerprint",
+                    "comparable_to_full_capture": false
+                }
+            },
             "measurement_url": "measurements/GS-2026-0021.html",
             "provenance_label": "App submission reviewed by Direct Sound Records"
         },

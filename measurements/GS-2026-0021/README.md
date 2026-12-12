@@ -24,6 +24,14 @@ Misura effettuata dopo aver diminuito velocità di rotazione dopo prima misurazi
 - audio interface full model: Art - USB Phono Plus
 - sample rate hz: not\_recorded
 
+## DIN-shaped wow and flutter estimate
+
+**0.017% RMS** is an estimate from the [saved rotation fingerprints](capture.json). The Android export contains only averaged speed readings for each angular section. Those averages lose some rapid fluctuations, so this estimate is excluded from comparisons with full-resolution DIN-shaped results.
+
+Each track contains eight revolutions of 36 speed readings. We processed them in capture order at the mean rate for that track (measured RPM × 36 ÷ 60, about 20 readings per second), without interpolation. After discarding the first quarter, we applied Groove Scope’s speed conditioning and DIN-shaped weighting to the remaining 216 readings per track. The mean of the two unrounded RMS estimates (left 0.017667%, right 0.016838%) rounds to 0.017%.
+
+The original recap below reports the unweighted readings.
+
 ## Measurement recap
 
 ### RPM and speed variation
@@ -89,5 +97,6 @@ Licence: CC BY 4.0. [Public measurement](https://measurements.directsoundrecords
 
 ## Changelog
 
+- 1.0.2 — Added a DIN-shaped RMS estimate derived from the archived speed bins. The original readings and reports are unchanged.
 - 1.0.1 — Corrected the cartridge name to Ortofon 2M Black. The original report and saved capture are unchanged.
 - 1.0.0 — Published the approved submission.
